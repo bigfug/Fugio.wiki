@@ -1,0 +1,1 @@
+Fugio (pronounced foo-gee-oh) is a software platform for building digital art quickly, with no programming experience required.
