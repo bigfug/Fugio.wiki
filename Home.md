@@ -1,5 +1,9 @@
 Fugio (pronounced foo-gee-oh) is an open visual programming applications for building digital art and creative projects quickly, with no programming experience required.
 
+## Documentation
+
+Fugio documentation lives at http://wiki.bigfug.com/Fugio
+
 ## Features
 
 * Easy to learn interface
@@ -7,7 +11,7 @@ Fugio (pronounced foo-gee-oh) is an open visual programming applications for bui
 * Open Source
 * No licence fees!
 * Cross-platform (Windows, OS X, Linux)
-* Stylesheet support - completely change the editor appearence 
+* Stylesheet support - completely change the editor appearance 
 * Easy to extend with custom plugins
 * Designed, developed, and maintained by artist [Alex May](http://www.alexmayarts.co.uk)
 
