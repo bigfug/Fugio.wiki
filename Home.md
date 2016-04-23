@@ -1,4 +1,4 @@
-Fugio (pronounced foo-gee-oh) is an open visual programming applications for building digital art and creative projects quickly, with no programming experience required.
+Fugio (pronounced foo-gee-oh) is an open visual programming system for building digital art and creative projects quickly, with no programming experience required.
 
 ## Documentation
 
