@@ -1,5 +1,9 @@
 Fugio (pronounced foo-gee-oh) is an open visual programming system for building digital art and creative projects quickly, with no programming experience required.
 
+## Download
+
+Download Fugio for Windows and OS X at http://www.bigfug.com/software/fugio
+
 ## Documentation
 
 Fugio documentation lives at http://wiki.bigfug.com/Fugio
