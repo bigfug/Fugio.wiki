@@ -48,6 +48,7 @@ Fugio documentation lives at http://wiki.bigfug.com/Fugio
 * Text - text processing nodes
 * Time - utilities for working with time
 * Timeline - advanced timeline framework with number, colour, grid, and signal tracks
+* TUIO - interface with tangible multitouch surfaces
 * VST - support for VST2 and VST3 audio processing plugins
 * XInput - read game controllers on Microsoft Windows
 
