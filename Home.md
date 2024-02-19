@@ -1,12 +1,8 @@
-Fugio (pronounced foo-gee-oh) is an open visual programming system for building digital art and creative projects quickly, with no programming experience required.
+Fugio (pronounced foo-gee-oh, with a soft 'gee') is an open visual programming system for building digital art and creative projects quickly, with no programming experience required.
 
 ## Download
 
-Download Fugio for Windows and OS X at http://www.bigfug.com/software/fugio
-
-## Documentation
-
-Fugio documentation lives at http://wiki.bigfug.com/Fugio
+Download Fugio at https://github.com/bigfug/Fugio/releases
 
 ## Features
 
@@ -17,40 +13,43 @@ Fugio documentation lives at http://wiki.bigfug.com/Fugio
 * Cross-platform (Windows, OS X, Linux)
 * Stylesheet support - completely change the editor appearance 
 * Easy to extend with custom plugins
-* Designed, developed, and maintained by artist [Alex May](http://www.alexmayarts.co.uk)
+* Designed, developed, and maintained by artist [Alex May](https://alexmayarts.co.uk)
 
 ### Core Plugins
 
-* Assimp - 3d model and animation loading via the Assimp library
 * Audio - multi-channel audio analysis, processing, and mixing
 * Core - general usage pins and nodes
-* DMX - interface to DMX lighting and control systems
-* ffmpeg - ffmpeg based video playback and recording (both with audio)
-* FFTW - fast fourier transforms using the FFTW library
 * File - file handling nodes
 * GUI - interactive controls for rapid prototyping
 * Image - image handling nodes
-* Kinect - video, depth, and user information (Kinect v1)
-* LeapMotion - hand tracking device
-* Lua - fast scripting support using the Lua language
 * Math - math functions
 * Multimedia - simple audio and video playback
 * Network - send and receive data over networks
-* OculusRift - integrate the Oculus Rift VR headset
-* OpenCV - advanced image processing algorithms
 * OpenGL - work with 3D geometry, shaders, and multiple outputs
-* OpenNI - Kinect support on Windows and OSX
 * OSC - Open Sound Control send and receive
 * Painter - script based 2d painting
-* PortAudio - cross-platform audio input and output
-* PortMidi - cross-platform MIDI input and output
 * QML - design dynamic and responsive user interfaces
-* RaspberryPi - added support for running on Raspberry Pi
 * Serial - communicate with Arduino boards and other serial port hardware
-* Spout - video sharing between applications on Windows
-* Syphon - video sharing between applications on OSX
 * Text - text processing nodes
 * Time - utilities for working with time
+
+## External Plugins
+
+* Assimp - 3d model and animation loading via the Assimp library
+* DMX - interface to DMX lighting and control systems
+* ffmpeg - ffmpeg based video playback and recording (both with audio)
+* FFTW - fast fourier transforms using the FFTW library
+* Kinect - video, depth, and user information (Kinect v1)
+* LeapMotion - hand tracking device
+* Lua - fast scripting support using the Lua language
+* OculusRift - integrate the Oculus Rift VR headset
+* OpenCV - advanced image processing algorithms
+* OpenNI - Kinect support on Windows and OSX
+* PortAudio - cross-platform audio input and output
+* PortMidi - cross-platform MIDI input and output
+* RaspberryPi - added support for running on Raspberry Pi
+* Spout - video sharing between applications on Windows
+* Syphon - video sharing between applications on OSX
 * Timeline - advanced timeline framework with number, colour, grid, and signal tracks
 * TUIO - interface with tangible multitouch surfaces
 * VST - support for VST2 and VST3 audio processing plugins
