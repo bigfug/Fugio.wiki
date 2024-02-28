@@ -16,7 +16,11 @@ The Float Threshold node compares each of the paired input values with the thres
 
 Initially the Float Threshold node only has a single Float input pin, so to make another, we can drag the link from the second node onto the body of the Float Threshold node.
 
+<img width="504" alt="Paired-Pins-Float-Threshold-01" src="https://github.com/bigfug/Fugio/assets/8349802/35eb121e-57d0-4184-a7c7-3670067738da">
+
 The link colour has turned gray to show that we can drop it here. When we release the mouse button, the node creates a new input pin and a new paired output pin:
+
+<img width="528" alt="Paired-Pins-Float-Threshold-02" src="https://github.com/bigfug/Fugio/assets/8349802/738cdc7d-37d5-4580-9b45-d12dba331d97">
 
 We can repeat this any number of times to create more input and output pairs.
 
