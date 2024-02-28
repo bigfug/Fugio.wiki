@@ -17,8 +17,8 @@ Download Fugio at https://github.com/bigfug/Fugio/releases
 
 ### Core Plugins
 
-* Audio - multi-channel audio analysis, processing, and mixing
-* Core - general usage pins and nodes
+* [Audio](https://github.com/bigfug/fugio-core-plugins/wiki/Audio-%28Plugin%29)- multi-channel audio analysis, processing, and mixing
+* [Core](https://github.com/bigfug/fugio-core-plugins/wiki/Core-%28Plugin%29)- general usage pins and nodes
 * File - file handling nodes
 * GUI - interactive controls for rapid prototyping
 * Image - image handling nodes
