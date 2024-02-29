@@ -4,6 +4,12 @@ Fugio (pronounced foo-gee-oh, with a soft 'gee') is an open visual programming s
 
 Download Fugio at https://github.com/bigfug/Fugio/releases
 
+## Compiling
+
+See this page for up to date information on compiling and running Fugio v4.0.
+
+[[Compiling and Running]]
+
 ## Features
 
 * Easy to learn interface
