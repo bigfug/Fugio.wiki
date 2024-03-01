@@ -6,11 +6,11 @@ It documents how to compile and run Fugio for development and deployment. Distri
 
 Fugio is a highly modular system, which means that the code is distributed over several source code repositories. This choice was made to reduce the number of external dependencies when working on individual plugins, at the expense of more configuration for developers who want to port Fugio to other platforms.
 
-Fugio is written in C++ and built using CMAKE on Qt6.
+Fugio is written in C++ and built using CMAKE on Qt.
 
-Qt5 is no longer supported as of Fugio v4.0
+Fugio compiles under Qt 5.15 and Qt 6.
 
-Plugin development will require a comfortable level of experience with C++ and Qt6, specifically working with C++ interfaces and Qt's signal and slots.
+Plugin development will require a comfortable level of experience with C++ and Qt, specifically working with C++ interfaces and Qt's signal and slots.
 
 Core system development and porting to other platforms will require an advanced experience level.
 
@@ -39,8 +39,8 @@ Because Fugio uses a header-only API approach, the new (and better) format of QO
 ## Repositories
 
 * Fugio - the editor, library, plugin manager, and library API (no plugins)
-* fugio-core-plugins - core plugins that only require Qt6 to compile
-* fugio-portaudio - audio recording and playback using the PortAudio library (requires Qt6 and PortAudio)
+* fugio-core-plugins - core plugins that only require Qt to compile
+* fugio-portaudio - audio recording and playback using the PortAudio library (requires Qt and PortAudio)
 * etc...
 
 There will be an example plugin template soon.
@@ -51,7 +51,7 @@ Each repository publishes its own API in a ZIP file that can be downloaded as ne
 
 ## Building Fugio
 
-- Install Qt6 including Serial Port and Web sockets
+- Install Qt including Serial Port and Web sockets
 - Clone the Fugio repository
 - Select the additional 'fugio-api' build target, which will create fugio-api.zip in the build directory
 
@@ -63,7 +63,7 @@ Each repository publishes its own API in a ZIP file that can be downloaded as ne
 
 ## Building fugio-core-plugins
 
-- Install Qt6 including Serial Port and Web sockets
+- Install Qt including Serial Port and Web sockets
 - Clone the fugio-core-plugins repository
 - Set the following CMake variables:
 - **FUGIO_API_ZIP_URL** - URL to fugio-api.zip (either from a GitHub release or local build) local example: file:///C:/dev/fugio/build-Fugio-Debug/fugio-api.zip
@@ -88,7 +88,7 @@ This example is included because it requires both the Fugio API and the fugio-co
 
 Currently the design for plugins is to have libraries statically linked. This approach may need to be adjusted in the future.
 
-- Install Qt6 including Serial Port and Web sockets
+- Install Qt including Serial Port and Web sockets
 - Clone the fugio-portaudio repository
 - Set the following CMake variables:
 - **FUGIO_API_ZIP_URL** - URL to fugio-api.zip (either from a GitHub release or local build) local example: file:///C:/dev/fugio/build-Fugio-Debug/fugio-api.zip
