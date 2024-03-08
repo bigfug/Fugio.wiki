@@ -8,7 +8,7 @@ Fugio is a highly modular system, which means that the code is distributed over 
 
 Fugio is written in C++ and built using CMAKE on Qt.
 
-Fugio compiles under Qt 5.15 and Qt 6.
+Fugio compiles Qt 6, but generally supports Qt 5.15 as well.
 
 Plugin development will require a comfortable level of experience with C++ and Qt, specifically working with C++ interfaces and Qt's signal and slots.
 

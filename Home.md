@@ -67,11 +67,11 @@ There are building blocks called nodes that have inputs and outputs. Link the in
 
 ## Learn useful, transferable knowledge
 
-Fugio calls everything by its real-world name and doesn’t introduce needless jargon.  What you learn here will be useful elsewhere.  It hides the code and leaves you to process the real data how you need to.
+Fugio calls everything by its real-world name and doesn’t introduce needless jargon. What you learn here will be useful elsewhere.  It hides the code and leaves you to process the real data how you need to.
 
 ## Make things first, learn programming on the way
 
-Learning to break an idea down into smaller steps that can be described in code is just as important as learning to write the code itself (and much less frustrating).   Using Fugio, you’ll naturally learn important programming concepts along the way without writing a single line of code.
+Learning to break an idea down into smaller steps that can be described in code is just as important as learning to write the code itself (and much less frustrating). Using Fugio, you’ll naturally learn important programming concepts along the way without writing a single line of code.
 
 ## Digital Preservation
 
@@ -87,11 +87,11 @@ Fugio aims to allow access to high and low level technologies without having to 
 
 ## Open API
 
-Fugio is built in C++ using the Qt 5 Project for its excellent cross-platform support.
+Fugio is built in C++ using the Qt Project for its excellent cross-platform support.
 
 There is a programming API for Fugio allowing you to create custom nodes, GUI components, and other parts of the system.
 
-You can use Visual Studio C++ Express on Windows, XCode on OS X, or standard build tools on Linux to create plugins - all free tools.
+You can use Visual Studio C++ Express on Windows, XCode on macOS, or standard build tools on Linux to create plugins - all free tools.
 
 ## History
 
